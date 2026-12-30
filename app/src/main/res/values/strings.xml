@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CycleTimer</string>
+    <string name="widget_small_name">CycleTimer 2×2 独立轴</string>
+    <string name="widget_medium_name">CycleTimer 4×2 切换轴</string>
+    <string name="widget_small_desc">绑定单个时间轴，显示状态与下次响铃时刻</string>
+    <string name="widget_medium_desc">可在全部时间轴间左右切换，查看完整状态</string>
+    <string name="widget_empty_title">暂无时间轴</string>
+    <string name="widget_empty_sub">点击打开 App 创建</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.CycleTimer" parent="android:Theme.Material.NoActionBar" />
+    <style name="Theme.CycleTimer.Ringing" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ringing_bg</item>
+        <item name="android:statusBarColor">@color/ringing_bg</item>
+        <item name="android:navigationBarColor">@color/ringing_bg</item>
+    </style>
+</resources>
